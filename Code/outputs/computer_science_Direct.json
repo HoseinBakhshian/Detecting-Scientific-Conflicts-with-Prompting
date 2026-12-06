@@ -1,4 +1,0 @@
-{
-  "conflicting_claim": "The superiority of deep learning models over tree ensembles on tabular data",
-  "conflict_type": "definition_scope_mismatch",
-  "explanation": "Paper A suggests that well-established neural architectures can serve as strong, competitive baselines for tabular problems, while neither DL nor GBDT is universally superior across all tasks. In contrast, Paper B argues that XGBoost remains stronger and easier to tune on its own, and that deep models can be useful as a complementary ensemble component rather than a standalone replacement."}
