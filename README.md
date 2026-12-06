@@ -17,8 +17,8 @@ How to use?
    1. Quit Ollama completely from the system tray (near the Windows clock).
    2. Open PowerShell.
    3. Run:
-      $env:OLLAMA_LLM_LIBRARY="cpu_avx2"
-      ollama serve
+      1. $env:OLLAMA_LLM_LIBRARY="cpu_avx2"
+      2. ollama serve
     4. do not close the PowerShell
 8. try to run the model again
    ollama run llama3.2:3b
