@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "minimum wage hike reduces fast-food employment",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A finds a 13% increase in fast-food employment in New Jersey after the minimum wage hike, while Paper B reports a 4.6% decline in fast-food employment in New Jersey using administrative payroll records, which Neumark and Wascher attribute to imprecise survey reporting"
+}

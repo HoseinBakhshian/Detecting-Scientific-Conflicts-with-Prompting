@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "deep learning models can universally outperform tree ensembles on tabular data",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A concludes that no single model family universally dominates tabular data and that FT-Transformer requires higher computational and training resources, while Paper B finds that XGBoost remains stronger and easier to tune on its own, and that a hybrid ensemble combining XGBoost with deep models achieves the best overall accuracy"
+}
